@@ -36,6 +36,18 @@ the other LineageOS projects.
 ## 4. Proprietary files
 The build needs `vendor/samsung/lt02wifi`: see `vendor/README.md`.
 
+## GitHub Actions
+
+The Actions workflow lives in [android_sm-t210_build](https://github.com/Mikon203/android_sm-t210_build).
+It uses the same self-hosted EC2 runner style and schedules shutdown two minutes after each job.
+
+Before running it, the runner needs at least 24 GiB combined RAM and swap and about 225 GiB free disk.
+Stage the six files from the proprietary-files guide on the runner under
+`$RUNNER_WORKSPACE/lt02wifi-proprietary/`, preserving the directory layout, for example
+`vendor/firmware/mrvl/sd8787_uapsta.bin` and `lib/hw/gps.sirf.so`.
+The Actions workflow copies these into the build tree; do not commit or upload those vendor files
+to this public repository.
+
 ## 5. Patched WebView
 Only for the `lineage-24.0` branch; the beta 1 tag does not have it.
 
