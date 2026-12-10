@@ -2,7 +2,7 @@
 <!-- Copy to .repo/local_manifests/lt02wifi.xml, then repo sync.
      To rebuild a released beta, use revision="refs/tags/<tag>" (see README.md). -->
 <manifest>
-  <remote name="lt02" fetch="https://github.com/1Jesper1/" />
+  <remote name="lt02" fetch="https://github.com/Mikon203/" />
   <project path="device/samsung/lt02wifi" remote="lt02" name="android_device_samsung_lt02wifi_goyawifi" revision="lineage-24.0" />
   <project path="kernel/samsung/lt02wifi" remote="lt02" name="android_kernel_samsung_lt02wifi_goyawifi" revision="lineage-24.0" />
   <project path="hardware/marvell/pxa-common" remote="lt02" name="android_hardware_marvell_pxa-common" revision="lineage-24.0" />
